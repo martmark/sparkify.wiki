@@ -90,10 +90,14 @@
     currentUserId: 1
   },
   ui: {
-
+    loading: true/false,
+    currentSong: 103,
+    shuffleOn: true/false,
+    repeatOn: true/false
   },
   errors: {
-
+    userErrors: ['Password must be 6 characters'],
+    sessionErrors: ['Incorrect username and/or password'],
   }
 }
 ```

@@ -69,6 +69,22 @@
         song_url: 'www.songrepository.com/242'
       }
     },
+    playlists: {
+      1: {
+        id: 1,
+        title: 'Chill Music',
+        description: 'Music for studying',
+        user_id: 1,
+        songIds: [3, 53, 55, 104, 293, 321]
+      },
+      83: {
+        id: 83,
+        title: 'Party Playlist',
+        description: 'Go-to playlist for turnin up',
+        user_id: 23,
+        songIds: [28, 32, 148, 236]
+      }
+    }
   }
 }
 ```

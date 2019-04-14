@@ -88,6 +88,12 @@
   },
   session: {
     currentUserId: 1
+  },
+  ui: {
+
+  },
+  errors: {
+
   }
 }
 ```

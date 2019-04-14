@@ -1,7 +1,7 @@
-`{\
-  entities: {\
-    users: {\
-      1: {\
+`{`
+`  entities: {`
+`    users: {`
+`      1: {`
         id: 1,\
         username: 'martin',\
         playlistIds: [1, 5, 11, 16]\

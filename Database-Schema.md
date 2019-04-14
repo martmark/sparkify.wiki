@@ -1,7 +1,4 @@
-Database schema\
-\
-\
-
+## Users\
 | column name    | Data Type | Details |
 |----------------|-----------|---------|
 |id              |integer    |not null, primary key

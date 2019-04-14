@@ -1,5 +1,5 @@
 ## `users`
-| column name    | Data Type | Details |
+| column name    | data type | details |
 |----------------|-----------|---------|
 |id              |integer    |not null, primary key
 |username        |string     |not null, unique, indexed
@@ -8,7 +8,7 @@
 
 
 ## `artists`
-| column name    | Data Type | Details |
+| column name    | data type | details |
 |----------------|-----------|---------|
 |id              |integer    |not null, primary key
 |name            |string     |not null, indexed
@@ -16,7 +16,7 @@
 |img_url         |string     |
 
 ## `albums`
-| column name    | Data Type | Details |
+| column name    | data type | details |
 |----------------|-----------|---------|
 |id              |integer    |not null, primary key
 |title           |string     |not null, indexed
@@ -26,7 +26,7 @@
 |img_url         |string     |
 
 ## `songs`
-| column name    | Data Type | Details |
+| column name    | data type | details |
 |----------------|-----------|---------|
 |id              |integer    |not null, primary key
 |title           |string     |not null, indexed
@@ -35,4 +35,16 @@
 |duration        |time       |not null
 |song_url        |string     |not null
 
+## `playlists`
+| column name    | data type | details |
+|----------------|-----------|---------|
+|id              |integer    |not null, primary key
+|user_id         |integer    |not null, indexed
+|description     |text       |
 
+## `playlist_songs
+| column name    | data type | details |
+|----------------|-----------|---------|
+|id              |integer    |not null, primary key
+|playlist_id     |integer    |not null
+|song_id         |integer    |not null

@@ -42,9 +42,17 @@
 |user_id         |integer    |not null, indexed
 |description     |text       |
 
-## `playlist_songs
+## `playlist_songs`
 | column name    | data type | details |
 |----------------|-----------|---------|
 |id              |integer    |not null, primary key
 |playlist_id     |integer    |not null
 |song_id         |integer    |not null
+
+## `follows`
+| column name    | data type | details |
+|----------------|-----------|---------|
+|id              |integer    |not null, primary key
+|user_id         |integer    |not null
+|followable_type |string     |not null
+|followable_id   |integer    |not null

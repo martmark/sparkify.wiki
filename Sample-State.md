@@ -30,6 +30,24 @@
         albumIds: [18, 149],
         songIds: [102, 103, 104, 105, 298, 299, 300, 301]
       }
+    },
+    Albums: {
+      5: {
+        id: 5,
+        title: 'Greeting From Michigan: The Great Lakes State',
+        artist_id: 5,
+        genre: 'Alternative',
+        year: 2003,
+        songIds: [64, 65, 66, 67, 68, 69, 70]
+      },
+      18: {
+        id: 18,
+        title: 'Very Necessary',
+        artist_id: 52,
+        genre: 'Hip Hop',
+        year: 1993,
+        songIds: [102, 103, 104, 105]
+      }
     }
   }
 }

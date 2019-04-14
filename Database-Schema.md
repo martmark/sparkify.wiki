@@ -5,7 +5,7 @@
 |username        |string     |not null, unique, indexed
 |password_digest |string     |not null
 |session_token   |string     |not null, unique
-|----------------|-----------|---------|
+
 
 ## artists
 | column name    | Data Type | Details |
@@ -14,4 +14,3 @@
 |username        |string     |not null, unique, indexed
 |password_digest |string     |not null
 |session_token   |string     |not null, unique
-|----------------|-----------|---------|

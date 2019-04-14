@@ -98,7 +98,9 @@
   errors: {
     userErrors: ['Password must be 6 characters'],
     sessionErrors: ['Incorrect username and/or password'],
+    playlistErrors: ['Title cannot be blank']
   }
 }
 ```
+\
 [Home](https://github.com/martmark/sparkify/wiki)

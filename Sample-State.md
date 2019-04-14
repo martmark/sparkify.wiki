@@ -85,6 +85,9 @@
         songIds: [28, 32, 148, 236]
       }
     }
+  },
+  session: {
+    currentUserId: 1
   }
 }
 ```

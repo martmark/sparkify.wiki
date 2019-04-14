@@ -31,14 +31,15 @@
         songIds: [102, 103, 104, 105, 298, 299, 300, 301]
       }
     },
-    Albums: {
+    albums: {
       5: {
         id: 5,
         title: 'Greeting From Michigan: The Great Lakes State',
         artist_id: 5,
         genre: 'Alternative',
         year: 2003,
-        songIds: [64, 65, 66, 67, 68, 69, 70]
+        songIds: [64, 65, 66, 67, 68, 69, 70],
+        img_url: 'www.albumcover.com'
       },
       18: {
         id: 18,
@@ -46,7 +47,8 @@
         artist_id: 52,
         genre: 'Hip Hop',
         year: 1993,
-        songIds: [102, 103, 104, 105]
+        songIds: [102, 103, 104, 105],
+        img_url: 'www.gettyimages.com'
       }
     }
   }

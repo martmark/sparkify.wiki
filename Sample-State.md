@@ -19,7 +19,7 @@
         name: 'Sufjan Stevens',
         bio: 'Michigan-born, Brooklyn-based singer/songwriter',
         img_url: 'www.xyz.com',
-        albumIds: [5, 28, 104],
+        albumIds: [15, 28, 104],
         songIds: [64, 65, 66, 67, 68, 69, 70, 211, 212, 213, 214]
       },
       52: {
@@ -32,8 +32,8 @@
       }
     },
     albums: {
-      5: {
-        id: 5,
+      15: {
+        id: 15,
         title: 'Greeting From Michigan: The Great Lakes State',
         artist_id: 5,
         genre: 'Alternative',
@@ -50,7 +50,25 @@
         songIds: [102, 103, 104, 105],
         img_url: 'www.gettyimages.com'
       }
-    }
+    },
+    songs: {
+      66: {
+        id: 66,
+        title: 'The Upper Peninsula',
+        artist_id: 5,
+        album_id: 15,
+        duration: '3:23',
+        song_url: 'www.songrepository.com/133'
+      },
+      103: {
+        id: 103,
+        title: 'Whatta Man',
+        artist_id: 52,
+        album_id: 18,
+        duration: '5:08',
+        song_url: 'www.songrepository.com/242'
+      }
+    },
   }
 }
 ```

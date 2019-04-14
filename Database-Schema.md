@@ -56,3 +56,5 @@
 |user_id         |integer    |not null
 |followable_type |string     |not null
 |followable_id   |integer    |not null
+
+[Home](https://github.com/martmark/sparkify/wiki)

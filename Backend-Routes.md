@@ -2,7 +2,9 @@
 `GET/ StaticPagesController#root`
 ### API Endpoints
 #### `users`
-`GET /api/users` _- returns info about relevant users_
+`GET /api/users` _returns info about relevant users_
+`GET /api/users/:userId` _returns info about a specific user_
+`POST /api/users` signs up new user
 \
 \
 [Home](https://github.com/martmark/sparkify/wiki)

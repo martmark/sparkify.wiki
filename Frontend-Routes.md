@@ -7,7 +7,9 @@
   - `Footer`
 
 ## Routes
-_The following routes, defined in App, will render as the main component.
+_The following routes, defined in App, will render as the main component._
++ `/`
+  - `Splash`
 
 
 

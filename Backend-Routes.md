@@ -14,6 +14,15 @@
 `POST /api/playlists` _creates a new playlist_ \
 `PATCH /api/playlists/:playlistId` _updates an existing playlist_ \
 `DELETE /api/playlists/:playlistId` _deletes an existing playlist_
+#### `artists`
+`GET /api/artists` _returns info about relevant artists_ \
+`GET /api/artists/:artistId` _returns info about a specific artist_
+#### `albums`
+`GET /api/albums` _returns info about relevant albums_ \
+`GET /api/albums/:albumId` _returns info about a specific album_
+#### `playlistSongs`
+`POST /api/playlist_songs` _adds a song to a playlist_ \
+`DELETE /api/playlist_songs/playlist_songId` _removes a song from a playlist`
 \
 \
 [Home](https://github.com/martmark/sparkify/wiki)

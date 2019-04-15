@@ -1,4 +1,4 @@
-## `users`
+### `users`
 | column name    | data type | details |
 |----------------|-----------|---------|
 |id              |integer    |not null, primary key
@@ -7,7 +7,7 @@
 |session_token   |string     |not null, unique
 
 
-## `artists`
+### `artists`
 | column name    | data type | details |
 |----------------|-----------|---------|
 |id              |integer    |not null, primary key
@@ -15,7 +15,7 @@
 |bio             |text       |
 |img_url         |string     |
 
-## `albums`
+### `albums`
 | column name    | data type | details |
 |----------------|-----------|---------|
 |id              |integer    |not null, primary key
@@ -25,7 +25,7 @@
 |year            |integer    |not null
 |img_url         |string     |
 
-## `songs`
+### `songs`
 | column name    | data type | details |
 |----------------|-----------|---------|
 |id              |integer    |not null, primary key
@@ -35,21 +35,21 @@
 |duration        |time       |not null
 |song_url        |string     |not null
 
-## `playlists`
+### `playlists`
 | column name    | data type | details |
 |----------------|-----------|---------|
 |id              |integer    |not null, primary key
 |user_id         |integer    |not null, indexed
 |description     |text       |
 
-## `playlist_songs`
+### `playlist_songs`
 | column name    | data type | details |
 |----------------|-----------|---------|
 |id              |integer    |not null, primary key
 |playlist_id     |integer    |not null
 |song_id         |integer    |not null
 
-## `follows`
+### `follows`
 | column name    | data type | details |
 |----------------|-----------|---------|
 |id              |integer    |not null, primary key

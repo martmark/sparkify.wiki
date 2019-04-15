@@ -10,6 +10,10 @@
 _The following routes, defined in App, will render as the main component._
 + `/`
   - `Splash`
++ `/login`
+  - `SessionForm`
++ `/signup`
+  - `SessionForm`
 
 
 

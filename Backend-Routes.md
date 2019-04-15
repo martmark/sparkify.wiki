@@ -12,7 +12,7 @@
 `GET /api/playlists` _returns info about relevant playlists_ \
 `GET /api/playlists/:playlistId` _returns info about a specific playlist_ \
 `POST /api/playlists` _creates a new playlist_ \
-`PATCH /api/playlists/:playlistId` _updates an existing playlist_
+`PATCH /api/playlists/:playlistId` _updates an existing playlist_ \
 `DELETE /api/playlists/:playlistId` _deletes an existing playlist_
 \
 \

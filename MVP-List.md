@@ -1,4 +1,4 @@
-Sparkify (working title) is a clone of Spotify that allows users to listen to music and create playlists that they can share with their friends.
+Sparkify (working title) is a clone of Spotify that allows users to listen to music and create playlists that other users can follow.
 ### 1. Hosting on Heroku _(0.5 days)_
 ### 2. New account creation, login, and guest/demo login _(2 days)_
 - Users can create an account, sign in, and sign out

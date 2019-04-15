@@ -2,7 +2,10 @@
 + `Root`
   - `App`
   - `NavBar`
+  - `SideBar`
   - **Main component will go here**
+  - `Footer`
+
 
 
 

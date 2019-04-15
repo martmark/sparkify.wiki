@@ -27,6 +27,11 @@ _The following routes, defined in App, will render as the main component._
 + `/browse/albums`
   - `AlbumIndex`
   - `AlbumIndexItem`
+#### Search
++ `/search`
+  - `SearchBar`
++ `/search/:query`
+  - `SearchIndex`
 #### Library (collection)
 + `/collection`
   - `CollectionNav`

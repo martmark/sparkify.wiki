@@ -16,6 +16,8 @@ _The following routes, defined in App, will render as the main component._
 + `/signup`
   - `SessionForm`
 #### Home (browse)
++ `/browse`
+  - `BrowseNav`
 + `/browse/playlists`
   - `PlaylistIndex`
   - `PlaylistIndexItem`
@@ -26,6 +28,8 @@ _The following routes, defined in App, will render as the main component._
   - `AlbumIndex`
   - `AlbumIndexItem`
 #### Library (collection)
++ `/collection`
+  - `CollectionNav`
 + `/collection/playlists`
   - `PlaylistIndex`
   - `PlaylistIndexItem`

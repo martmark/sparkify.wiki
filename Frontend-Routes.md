@@ -15,6 +15,11 @@ _The following routes, defined in App, will render as the main component._
   - `SessionForm`
 + `/signup`
   - `SessionForm`
+#### Browse
++ `/browse`
+  - `/browse/playlists`
+    * `PlaylistIndex`
+    * `PlaylistIndexItem`
 
 
 

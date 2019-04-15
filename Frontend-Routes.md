@@ -15,11 +15,26 @@ _The following routes, defined in App, will render as the main component._
   - `SessionForm`
 + `/signup`
   - `SessionForm`
-#### Browse
-+ `/browse`
-  - `/browse/playlists`
-    * `PlaylistIndex`
-    * `PlaylistIndexItem`
+#### Home (browse)
++ `/browse/playlists`
+  - `PlaylistIndex`
+  - `PlaylistIndexItem`
++ `/browse/artists`
+  - `ArtistIndex`
+  - `ArtistIndexItem`
++ `/browse/albums`
+  - `AlbumIndex`
+  - `AlbumIndexItem`
+#### Library (collection)
++ `/collection/playlists`
+  - `PlaylistIndex`
+  - `PlaylistIndexItem`
++ `/collection/artists`
+  - `ArtistIndex`
+  - `ArtistIndexItem`
++ `/collection/albums`
+  - `AlbumIndex`
+  - `AlbumIndexItem`
 
 
 

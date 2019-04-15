@@ -44,6 +44,15 @@ _The following routes, defined in App, will render as the main component._
 + `/collection/albums`
   - `AlbumIndex`
   - `AlbumIndexItem`
+#### Playlists
++ `/playlists/:playlistId`
+  - `PlaylistShow`
+    * `SongIndex`
+    * `SongIndexItem`
++ `/playlists/new`
+  - `PlaylistForm`
++ `/playlists/:playlistId/edit`
+  - `PlaylistForm`
 
 
 

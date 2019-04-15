@@ -53,6 +53,20 @@ _The following routes, defined in App, will render as the main component._
   - `PlaylistForm`
 + `/playlists/:playlistId/edit`
   - `PlaylistForm`
+#### Artists
++ `/artists/:artistId`
+  - `ArtistShow`
+    * `AlbumIndex`
+    * `AlbumIndexItem`
+    * `SongIndex`
+    * `SongIndexItem`
++ `/artists/:artistId/about`
+  - `ArtistBio`
+#### Albums
++ `/albums/:albumId`
+  - `AlbumShow`
+    * `SongIndex`
+    * `SongIndexItem`
 
 
 

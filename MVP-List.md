@@ -1,2 +1,2 @@
-# 1. User Auth
+## 1. User Auth
 [Home](https://github.com/martmark/sparkify/wiki)

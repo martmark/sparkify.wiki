@@ -22,7 +22,7 @@
 `GET /api/albums/:albumId` _returns info about a specific album_
 #### `playlistSongs`
 `POST /api/playlist_songs` _adds a song to a playlist_ \
-`DELETE /api/playlist_songs/playlist_songId` _removes a song from a playlist`
+`DELETE /api/playlist_songs/:playlist_songId` _removes a song from a playlist_
 \
 \
 [Home](https://github.com/martmark/sparkify/wiki)

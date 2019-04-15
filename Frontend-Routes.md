@@ -8,7 +8,7 @@
 
 ## Routes
 _The following routes, defined in App, will render as the main component._
-### User Auth
+#### User Auth
 + `/`
   - `Splash`
 + `/login`

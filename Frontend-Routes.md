@@ -2,6 +2,7 @@
 + `Root`
   - `App`
   - `NavBar`
+  - **Main component will go here**
 
 
 

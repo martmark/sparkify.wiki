@@ -14,7 +14,7 @@ Sparkify (working title) is a clone of Spotify that allows users to listen to mu
 - Users can toggle between pause/play
 - Users can skip to the next song and go back to the previous song
 - Users can toggle 'shuffle' and 'repeat' on/off
-### 5. Search _- 1.5 days_
+### 5. Search _- 2 days_
 - Users can search for artists and their albums/songs
 - Users can search for other users and their playlists
 ### 6. Following _- 2 days_

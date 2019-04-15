@@ -2,7 +2,7 @@ Sparkify (working title) is a clone of Spotify that allows users to listen to mu
 ### 1. Hosting on Heroku _(0.5 days)_
 ### 2. New account creation, login, and guest/demo login _(2 days)_
 - Users can create an account, sign in, and sign out
-- Visitors can use a demo login to access the site
+- Users can use a demo login to access the site
 - Certain features will only be available to signed-in users
 ### 3. Playlists/Songs _(2 days)_
 - Users can create playlists

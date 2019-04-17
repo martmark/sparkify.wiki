@@ -1,1 +1,0 @@
-[sparkify.herokuapp.com](www.sparkify.herokuapp.com)

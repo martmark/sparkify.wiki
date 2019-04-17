@@ -1,1 +1,1 @@
-[Live Link](http://www.sparkify.herokuapp.com)
+[Live Link](http://sparkify.herokuapp.com)
